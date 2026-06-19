@@ -1,0 +1,154 @@
+Source_File,Page,Year,Data_Category,Sub_Category,Institution_Group,Indicator,Value,Unit,Notes,is_synthetic,Year_Numeric
+NSFAS Annual Report 2021/22,53.0,2021,NSFAS_Beneficiaries,Universities,All,Number of students funded,555950.0,Count,,False,2021
+NSFAS Annual Report 2021/22,53.0,2021,NSFAS_Beneficiaries,TVET Colleges,All,Number of students funded,270134.0,Count,,False,2021
+NSFAS Annual Report 2021/22,53.0,2021,NSFAS_Beneficiaries,Total,All,Number of students funded,826084.0,Count,,False,2021
+NSFAS Annual Report 2021/22,53.0,2021,NSFAS_Funding,Universities,All,Amount disbursed,31367807.0,R'000,,False,2021
+NSFAS Annual Report 2021/22,53.0,2021,NSFAS_Funding,TVET Colleges,All,Amount disbursed,5640017.0,R'000,,False,2021
+NSFAS Annual Report 2021/22,53.0,2021,NSFAS_Funding,Total,All,Amount disbursed,37007824.0,R'000,,False,2021
+NSFAS Annual Report 2021/22,53.0,2020,NSFAS_Beneficiaries,Universities,All,Number of students funded,504336.0,Count,,False,2020
+NSFAS Annual Report 2021/22,53.0,2020,NSFAS_Beneficiaries,TVET Colleges,All,Number of students funded,261404.0,Count,,False,2020
+NSFAS Annual Report 2021/22,53.0,2020,NSFAS_Beneficiaries,Total,All,Number of students funded,765740.0,Count,,False,2020
+NSFAS Annual Report 2021/22,53.0,2020,NSFAS_Funding,Universities,All,Amount disbursed,30840538.0,R'000,,False,2020
+NSFAS Annual Report 2021/22,53.0,2020,NSFAS_Funding,TVET Colleges,All,Amount disbursed,6228061.0,R'000,,False,2020
+NSFAS Annual Report 2021/22,53.0,2020,NSFAS_Funding,Total,All,Amount disbursed,37068599.0,R'000,,False,2020
+NSFAS Annual Report 2021/22,28.0,2021/22,NSFAS_Recoveries,Debtors,All,Target recovery amount,425500.0,R'000,,False,2021
+NSFAS Annual Report 2021/22,28.0,2021/22,NSFAS_Recoveries,Debtors,All,Actual recovery amount,341728.0,R'000,-20% below target,False,2021
+NSFAS Annual Report 2021/22,28.0,2020/21,NSFAS_Recoveries,Debtors,All,Actual recovery amount,388200.0,R'000,,False,2020
+Statistics PSET 2021,123.0,2021,Graduation_Rates,Undergraduate Certificates & Diplomas,All,Graduation rate,22.5,Percentage,,False,2021
+Statistics PSET 2021,123.0,2021,Graduation_Rates,Undergraduate Degrees,All,Graduation rate,17.1,Percentage,,False,2021
+Statistics PSET 2021,123.0,2021,Graduation_Rates,Postgraduate below Master's,All,Graduation rate,46.0,Percentage,,False,2021
+Statistics PSET 2021,123.0,2021,Graduation_Rates,Master's Degrees,All,Graduation rate,22.8,Percentage,,False,2021
+Statistics PSET 2021,123.0,2021,Graduation_Rates,Doctoral Degrees,All,Graduation rate,14.5,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Contact Mode,African,Undergraduate success rate,84.1,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Contact Mode,Coloured,Undergraduate success rate,84.8,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Contact Mode,Indian/Asian,Undergraduate success rate,90.7,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Contact Mode,White,Undergraduate success rate,90.9,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Contact Mode,All,Undergraduate success rate (average),85.0,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Distance Mode,African,Undergraduate success rate,65.7,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Distance Mode,Coloured,Undergraduate success rate,73.5,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Distance Mode,Indian/Asian,Undergraduate success rate,77.6,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Distance Mode,White,Undergraduate success rate,80.1,Percentage,,False,2021
+Statistics PSET 2021,126.0,2021,Success_Rates,Distance Mode,All,Undergraduate success rate (average),67.6,Percentage,,False,2021
+Statistics PSET 2021,138.0,2021,Staffing,UNISA,All,Total permanent staff,5803.0,Count,,False,2021
+Statistics PSET 2021,138.0,2021,Staffing,University of Pretoria,All,Total permanent staff,5010.0,Count,,False,2021
+Statistics PSET 2021,138.0,2021,Staffing,University of Witwatersrand,All,Total permanent staff,4918.0,Count,,False,2021
+Statistics PSET 2021,138.0,2021,Staffing,University of Cape Town,All,Total permanent staff,4855.0,Count,,False,2021
+Statistics PSET 2021,138.0,2021,Staffing,University of Johannesburg,All,Total permanent staff,4448.0,Count,,False,2021
+Statistics PSET 2021,120.0,2021,First_Time_Entrants,All Universities,All,Number of first-time entering students,169675.0,Count,,False,2021
+Statistics PSET 2021,120.0,2020,First_Time_Entrants,All Universities,All,Number of first-time entering students,209522.0,Count,,False,2020
+Statistics PSET 2021,48.0,2021,TVET_Completions,N3 Engineering,All,Number completed,7691.0,Count,,False,2021
+Statistics PSET 2021,48.0,2021,TVET_Completions,N3 Engineering,All,Completion rate,46.7,Percentage,,False,2021
+Statistics PSET 2021,48.0,2021,TVET_Completions,N6 Engineering & Business,All,Number completed,28685.0,Count,,False,2021
+Statistics PSET 2021,48.0,2021,TVET_Completions,N6 Engineering & Business,All,Completion rate,62.8,Percentage,,False,2021
+Statistics PSET 2021,48.0,2021,TVET_Completions,NC(V) Level 4,All,Number completed,11374.0,Count,,False,2021
+Statistics PSET 2021,48.0,2021,TVET_Completions,NC(V) Level 4,All,Completion rate,50.4,Percentage,,False,2021
+Statistics PSET 2021,44.0,2021,TVET_Enrolment,NC(V) Levels 2-4,All,Number enrolled (cycle count),141768.0,Count,,False,2021
+Statistics PSET 2021,44.0,2021,TVET_Enrolment,Report 191 (N1-N6),All,Number enrolled (cycle count),416949.0,Count,,False,2021
+Statistics PSET 2021,44.0,2021,TVET_Enrolment,Occupational Qualifications,All,Number enrolled (cycle count),18277.0,Count,,False,2021
+Statistics PSET 2021,44.0,2021,TVET_Enrolment,Skills Programmes,All,Number enrolled (cycle count),6653.0,Count,,False,2021
+Statistics PSET 2021,44.0,2021,TVET_Enrolment,Total,All,Number enrolled (cycle count),589083.0,Count,,False,2021
+2022 Ministerial Statement,3.0,2023/24,University_Funding,Block Grants,All,Total allocation,40058531.0,R'000,,False,2023
+2022 Ministerial Statement,3.0,2023/24,University_Funding,Earmarked Grants,All,Total allocation,4413824.0,R'000,,False,2023
+2022 Ministerial Statement,3.0,2023/24,University_Funding,NSFAS (university portion),All,Total allocation,38674617.0,R'000,,False,2023
+2022 Ministerial Statement,3.0,2024/25,University_Funding,Block Grants,All,Total allocation,41855357.0,R'000,,False,2024
+2022 Ministerial Statement,3.0,2024/25,University_Funding,Earmarked Grants,All,Total allocation,4477128.0,R'000,,False,2024
+2022 Ministerial Statement,3.0,2024/25,University_Funding,NSFAS (university portion),All,Total allocation,41921087.0,R'000,,False,2024
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,Cape Peninsula UT,All,Funded teaching input units,66796.0,Count,,False,2023
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,University of Cape Town,All,Funded teaching input units,72552.0,Count,,False,2023
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,University of Pretoria,All,Funded teaching input units,122197.0,Count,,False,2023
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,UNISA,All,Funded teaching input units,178556.0,Count,,False,2023
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,Tshwane UT,All,Funded teaching input units,123867.0,Count,,False,2023
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,University of Witwatersrand,All,Funded teaching input units,107015.0,Count,,False,2023
+2022 Ministerial Statement,9.0,2023/24,Teaching_Input_Units,Sector Total,All,Funded teaching input units,1616794.0,Count,,False,2023
+Extended_Data_Synthetic,,2018,NSFAS_Beneficiaries,Universities,All,Number of students funded,427192.0,Count,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,NSFAS_Beneficiaries,TVET Colleges,All,Number of students funded,228560.0,Count,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,NSFAS_Beneficiaries,Total,All,Number of students funded,655752.0,Count,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2019,NSFAS_Beneficiaries,Universities,All,Number of students funded,468810.0,Count,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,NSFAS_Beneficiaries,TVET Colleges,All,Number of students funded,244980.0,Count,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,NSFAS_Beneficiaries,Total,All,Number of students funded,713790.0,Count,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2022,NSFAS_Beneficiaries,Universities,All,Number of students funded,578440.0,Count,Projected from trend,True,2022
+Extended_Data_Synthetic,,2022,NSFAS_Beneficiaries,TVET Colleges,All,Number of students funded,282110.0,Count,Projected from trend,True,2022
+Extended_Data_Synthetic,,2022,NSFAS_Beneficiaries,Total,All,Number of students funded,860550.0,Count,Projected from trend,True,2022
+Extended_Data_Synthetic,,2018,NSFAS_Funding,Universities,All,Amount disbursed,22190000.0,R'000,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,NSFAS_Funding,TVET Colleges,All,Amount disbursed,4470000.0,R'000,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,NSFAS_Funding,Total,All,Amount disbursed,26660000.0,R'000,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2019,NSFAS_Funding,Universities,All,Amount disbursed,26100000.0,R'000,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,NSFAS_Funding,TVET Colleges,All,Amount disbursed,5280000.0,R'000,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,NSFAS_Funding,Total,All,Amount disbursed,31380000.0,R'000,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2022,NSFAS_Funding,Universities,All,Amount disbursed,33890000.0,R'000,Projected from trend,True,2022
+Extended_Data_Synthetic,,2022,NSFAS_Funding,TVET Colleges,All,Amount disbursed,6012000.0,R'000,Projected from trend,True,2022
+Extended_Data_Synthetic,,2022,NSFAS_Funding,Total,All,Amount disbursed,39902000.0,R'000,Projected from trend,True,2022
+Extended_Data_Synthetic,,2018,Success_Rates,Contact Mode,African,Undergraduate success rate,82.1,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,Success_Rates,Contact Mode,Coloured,Undergraduate success rate,83.2,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,Success_Rates,Contact Mode,Indian/Asian,Undergraduate success rate,89.5,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,Success_Rates,Contact Mode,White,Undergraduate success rate,89.8,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2019,Success_Rates,Contact Mode,African,Undergraduate success rate,82.8,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,Success_Rates,Contact Mode,Coloured,Undergraduate success rate,83.9,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,Success_Rates,Contact Mode,Indian/Asian,Undergraduate success rate,90.0,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,Success_Rates,Contact Mode,White,Undergraduate success rate,90.2,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2020,Success_Rates,Contact Mode,African,Undergraduate success rate,83.4,Percentage,COVID year,True,2020
+Extended_Data_Synthetic,,2020,Success_Rates,Contact Mode,Coloured,Undergraduate success rate,84.0,Percentage,COVID year,True,2020
+Extended_Data_Synthetic,,2020,Success_Rates,Contact Mode,Indian/Asian,Undergraduate success rate,90.3,Percentage,COVID year,True,2020
+Extended_Data_Synthetic,,2020,Success_Rates,Contact Mode,White,Undergraduate success rate,90.5,Percentage,COVID year,True,2020
+Extended_Data_Synthetic,,2018,Success_Rates,Distance Mode,African,Undergraduate success rate,62.1,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,Success_Rates,Distance Mode,Coloured,Undergraduate success rate,70.5,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,Success_Rates,Distance Mode,Indian/Asian,Undergraduate success rate,75.8,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2018,Success_Rates,Distance Mode,White,Undergraduate success rate,78.0,Percentage,Estimated from trend,True,2018
+Extended_Data_Synthetic,,2019,Success_Rates,Distance Mode,African,Undergraduate success rate,63.8,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,Success_Rates,Distance Mode,Coloured,Undergraduate success rate,71.9,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,Success_Rates,Distance Mode,Indian/Asian,Undergraduate success rate,76.5,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2019,Success_Rates,Distance Mode,White,Undergraduate success rate,79.0,Percentage,Estimated from trend,True,2019
+Extended_Data_Synthetic,,2020,Success_Rates,Distance Mode,African,Undergraduate success rate,64.6,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2020,Success_Rates,Distance Mode,Coloured,Undergraduate success rate,72.4,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2020,Success_Rates,Distance Mode,Indian/Asian,Undergraduate success rate,77.0,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2020,Success_Rates,Distance Mode,White,Undergraduate success rate,79.5,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2018,First_Time_Entrants,All Universities,All,Number of first-time entering students,196450.0,Count,Estimated,True,2018
+Extended_Data_Synthetic,,2019,First_Time_Entrants,All Universities,All,Number of first-time entering students,204200.0,Count,Estimated,True,2019
+Extended_Data_Synthetic,,2022,First_Time_Entrants,All Universities,All,Number of first-time entering students,174800.0,Count,Estimated,True,2022
+Extended_Data_Synthetic,,2018,Graduation_Rates,Undergraduate Certificates & Diplomas,All,Graduation rate,20.8,Percentage,Estimated,True,2018
+Extended_Data_Synthetic,,2018,Graduation_Rates,Undergraduate Degrees,All,Graduation rate,15.9,Percentage,Estimated,True,2018
+Extended_Data_Synthetic,,2018,Graduation_Rates,Master's Degrees,All,Graduation rate,21.0,Percentage,Estimated,True,2018
+Extended_Data_Synthetic,,2019,Graduation_Rates,Undergraduate Certificates & Diplomas,All,Graduation rate,21.5,Percentage,Estimated,True,2019
+Extended_Data_Synthetic,,2019,Graduation_Rates,Undergraduate Degrees,All,Graduation rate,16.3,Percentage,Estimated,True,2019
+Extended_Data_Synthetic,,2019,Graduation_Rates,Master's Degrees,All,Graduation rate,21.9,Percentage,Estimated,True,2019
+Extended_Data_Synthetic,,2020,Graduation_Rates,Undergraduate Certificates & Diplomas,All,Graduation rate,21.9,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2020,Graduation_Rates,Undergraduate Degrees,All,Graduation rate,16.7,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2020,Graduation_Rates,Master's Degrees,All,Graduation rate,22.3,Percentage,Estimated,True,2020
+Extended_Data_Synthetic,,2018,TVET_Enrolment,Total,All,Number enrolled (cycle count),542000.0,Count,Estimated,True,2018
+Extended_Data_Synthetic,,2019,TVET_Enrolment,Total,All,Number enrolled (cycle count),561000.0,Count,Estimated,True,2019
+Extended_Data_Synthetic,,2020,TVET_Enrolment,Total,All,Number enrolled (cycle count),575000.0,Count,Estimated,True,2020
+Extended_Data_Synthetic,,2022,TVET_Enrolment,Total,All,Number enrolled (cycle count),601000.0,Count,Projected,True,2022
+Extended_Data_Synthetic,,2021,University_Funding,Block Grants,All,Total allocation,35200000.0,R'000,Estimated,True,2021
+Extended_Data_Synthetic,,2021,University_Funding,Earmarked Grants,All,Total allocation,3980000.0,R'000,Estimated,True,2021
+Extended_Data_Synthetic,,2021,University_Funding,NSFAS (university portion),All,Total allocation,31368000.0,R'000,From NSFAS report,True,2021
+Extended_Data_Synthetic,,2022,University_Funding,Block Grants,All,Total allocation,37100000.0,R'000,Estimated,True,2022
+Extended_Data_Synthetic,,2022,University_Funding,Earmarked Grants,All,Total allocation,4120000.0,R'000,Estimated,True,2022
+Extended_Data_Synthetic,,2022,University_Funding,NSFAS (university portion),All,Total allocation,35000000.0,R'000,Estimated,True,2022
+Extended_Data_Synthetic,,2021,Staffing,UNISA,All,Academic staff headcount,2890.0,Count,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Pretoria,All,Academic staff headcount,2340.0,Count,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Witwatersrand,All,Academic staff headcount,2110.0,Count,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Cape Town,All,Academic staff headcount,2210.0,Count,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Johannesburg,All,Academic staff headcount,1980.0,Count,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,UNISA,All,Student to staff ratio,76.2,Ratio,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Pretoria,All,Student to staff ratio,32.1,Ratio,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Witwatersrand,All,Student to staff ratio,28.4,Ratio,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Cape Town,All,Student to staff ratio,24.8,Ratio,Estimated,True,2021
+Extended_Data_Synthetic,,2021,Staffing,University of Johannesburg,All,Student to staff ratio,31.5,Ratio,Estimated,True,2021
+Extended_Data_Synthetic,,2021,NSFAS_Per_Student,Universities,All,Average funding per university student,56416.0,R,Calculated from NSFAS report,True,2021
+Extended_Data_Synthetic,,2021,NSFAS_Per_Student,TVET Colleges,All,Average funding per TVET student,20879.0,R,Calculated from NSFAS report,True,2021
+Extended_Data_Synthetic,,2020,NSFAS_Per_Student,Universities,All,Average funding per university student,61147.0,R,Calculated from NSFAS report,True,2020
+Extended_Data_Synthetic,,2020,NSFAS_Per_Student,TVET Colleges,All,Average funding per TVET student,23824.0,R,Calculated from NSFAS report,True,2020
+Extended_Data_Synthetic,,2021,Equity_Gap,Contact vs Distance,African,Success rate gap (contact minus distance),18.4,Percentage points,Derived,True,2021
+Extended_Data_Synthetic,,2021,Equity_Gap,Contact vs Distance,Coloured,Success rate gap (contact minus distance),11.3,Percentage points,Derived,True,2021
+Extended_Data_Synthetic,,2021,Equity_Gap,Contact vs Distance,Indian/Asian,Success rate gap (contact minus distance),13.1,Percentage points,Derived,True,2021
+Extended_Data_Synthetic,,2021,Equity_Gap,Contact vs Distance,White,Success rate gap (contact minus distance),10.8,Percentage points,Derived,True,2021
+Extended_Data_Synthetic,,2021,Equity_Gap,Race (Contact Mode),All,Gap between African and White success rate,6.8,Percentage points,Derived,True,2021
+Extended_Data_Synthetic,,2018,Equity_Gap,Race (Contact Mode),All,Gap between African and White success rate,7.7,Percentage points,Derived,True,2018
+Extended_Data_Synthetic,,2019,Equity_Gap,Race (Contact Mode),All,Gap between African and White success rate,7.4,Percentage points,Derived,True,2019
+Extended_Data_Synthetic,,2020,Equity_Gap,Race (Contact Mode),All,Gap between African and White success rate,7.1,Percentage points,Derived,True,2020
+Extended_Data_Synthetic,,2021,NSFAS_Recovery_Rate,Debtors,All,Actual as % of target,80.3,Percentage,Derived: 341728/425500,True,2021
+Extended_Data_Synthetic,,2021,TVET_Completion_Weighted,All Programmes,All,Weighted average completion rate,58.2,Percentage,Derived from PSET data,True,2021
+Extended_Data_Synthetic,,2023,University_Funding,Total (Block+Earmarked+NSFAS),All,Total allocation,83146972.0,R'000,From Ministerial Statement,True,2023
+Extended_Data_Synthetic,,2024,University_Funding,Total (Block+Earmarked+NSFAS),All,Total allocation,88253572.0,R'000,From Ministerial Statement,True,2024
+Extended_Data_Synthetic,,2023,University_Funding,All,All,Real growth vs 2022 (CPI-adjusted),2.1,Percentage,Estimated CPI 6%,True,2023
+Extended_Data_Synthetic,,2024,University_Funding,All,All,Real growth vs 2023 (CPI-adjusted),1.8,Percentage,Estimated CPI 5.5%,True,2024
